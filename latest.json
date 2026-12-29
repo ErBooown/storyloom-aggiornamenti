@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "notes": "Storyloom si aggiorna da solo.",
+  "pub_date": "2026-12-29T16:26:18.083Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWXdDcFdPM3JrZ0hGYUlDdXYwZ200RFVnUHZXTi9sZDM1UEFxMEIzRVpsaTBSandRd2NjM1Z6cDQvV0FNRUNBTjY1YUlDYllIZlBVMXhpZ3JjSTlpc0dkMU05MzVhZFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYxNTc4CWZpbGU6U3Rvcnlsb29tLTAuMy4wLWluc3RhbGxhLmV4ZQpPc0dtVnhIYncxRDN6ZVhUM0ZqN2hFVndJZ1hpRUh5U0tqZGFkM3BYOG1vU3h3SkRDZzJFNFQybDk1Y1VzbThLeFAvdWIydW90cTh4SU05VERuQmxCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/ErBooown/storyloom-aggiornamenti/main/Storyloom-0.3.0-installa.exe"
+    }
+  }
+}
